@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Hakan ❤️ Nur Evşan",
+  "short_name": "Hakan ❤️ Nur",
+  "description": "Hakan ve Nur Evşan'a özel romantik alan.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#180b19",
+  "theme_color": "#180b19",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
